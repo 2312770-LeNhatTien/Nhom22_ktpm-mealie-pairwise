@@ -4,13 +4,13 @@
 
 ## Thành viên
 
-| MSSV | Họ tên | Vai trò | Phụ trách trong báo cáo giữa kỳ |
+| MSSV | Họ tên | Vai trò | Phụ trách trong đề tài |
 | --- | --- | --- | --- |
-| 2312770 | Lê Nhật Tiến | Nhóm trưởng, quản lý dự án | Kế hoạch kiểm thử (mục 1.1–1.5, 3.3.1–3.3.3, 3.3.8–3.3.10, 3.4), ghép báo cáo, slide |
-| 2312731 | Nguyễn Phú Quý | Môi trường và demo | Môi trường, bằng chứng chạy (mục 4.2) |
-| 2312769 | Hồ Quốc Tiến | Phân tích hệ thống | Sơ đồ use case, kiến trúc, module (mục 3.2) |
-| 2312776 | Bùi Ngọc Toàn | Kỹ thuật Pairwise | Model PICT, test case, dữ liệu test (mục 2.1, 2.2, 3.3.6, 3.3.7) |
-| 2312792 | Nguyễn Đình Tuấn | API và tự động hóa | Luồng dữ liệu, bất biến, script chạy thử (mục 3.2.4, 3.3.5, 3.4.3) |
+| 2312770 | Lê Nhật Tiến | Nhóm trưởng | Quản lý nhóm, cùng cài đặt môi trường, lập kế hoạch kiểm thử, test luồng tìm kiếm, viết báo cáo và slide |
+| 2312792 | Nguyễn Đình Tuấn | Thành viên | Lập kế hoạch kiểm thử, khung pytest, test luồng tìm kiếm, CI |
+| 2312776 | Bùi Ngọc Toàn | Thành viên | Model PICT, sinh test case, test luồng công thức, so sánh 3 mức phủ |
+| 2312769 | Hồ Quốc Tiến | Thành viên | Phân tích hệ thống, test luồng kế hoạch bữa ăn, test âm, phiếu lỗi |
+| 2312731 | Nguyễn Phú Quý | Thành viên | Cài đặt môi trường, test luồng mua sắm, kiểm chứng máy sạch |
 
 ## Phiên bản hệ thống được kiểm thử
 
